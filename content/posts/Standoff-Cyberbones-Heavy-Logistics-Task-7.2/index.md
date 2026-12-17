@@ -15,7 +15,7 @@ which led attackers to discover a password file on the workstation of a user, an
 
 # Introduction
 
-The Standoff Cyberbones is a virtual environment which puts us in a situation of a cyber defender for a fictional state
+The Standoff Cyberbones (now Standoff Defend) is a virtual environment which puts us in a situation of a cyber defender for a fictional state
 called **State F**. State F possesses a number of critical Industries, which were attacked during the
 Standoff Cyberbattle 2022. State F's industries are **digital twins** of real industries like Banking, Heavy Logistics, City & Housing Utilities ... etc.
 
