@@ -5,6 +5,7 @@ title = 'Standoff365 Carbon IT Company'
 tags = ['standoff365', 'active-directory', 'cve-2024-4577', 'clixml', 'adcs', 'esc7', 'winrm']
 image = "featured.jpeg"
 summary = """
+Walkthrough of compromising CARBON (10.124.249.4) in the Standoff365 standalone segment—chaining XAMPP CVE-2024-4577 RCE, Responder NTLMv2 cracking, SSH password spraying, DPAPI Import-Clixml secret recovery, AD CS ESC7 certificate abuse, and Evil-WinRM pass-the-hash around AV/EDR friction.
 """
 +++
 
@@ -588,3 +589,11 @@ bf24b87c-b80e-4951-828e-ad72880aae6e
 ```
 
 ## Ref
+
+- [kiberjen writeup](https://habr.com/ru/companies/pt/articles/1042936/)
+- https://github.com/AlperenY-cs/CVE-2024-4577
+- https://0xdf.gitlab.io/2018/10/11/pwk-notes-post-exploitation-windows-file-transfers.html
+- https://powershellisfun.com/2024/08/09/using-export-clixml-and-import-clixml-for-credentials-in-powershell-scripts/
+- https://www.thehacker.recipes/ad/movement/adcs/
+- https://www.thehacker.recipes/ad/movement/adcs/certificate-templates
+- https://docs.specterops.io/ghostpack-docs/Certify.wik-mdx/esc7-vulnerable-certificate-authority-access-control#ca-security-roles
