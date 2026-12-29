@@ -1,6 +1,6 @@
 +++
 date = '2026-12-23T16:26:33+01:00'
-draft = true
+draft = false
 title = 'Standoff365 Carbon IT Company'
 tags = ['standoff365', 'active-directory', 'cve-2024-4577', 'clixml', 'adcs', 'esc7', 'winrm']
 image = "featured.jpeg"
